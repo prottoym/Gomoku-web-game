@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Gomoku</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Gomoku <span class="badge" onclick="showRules()">Rule</span></h1>
+
+    <div id="rule" onclick="hideRules()">
+        <div class="rulebox" onclick="event.stopPropagation()">
+            <h2>How to Play</h2>
+            <ul>
+                <li>Two players take turns place stones on the board.</li>
+                <li>Player 1 have <strong>⚫ Black</strong>, Player 2 have<strong>⚪ White</strong>.</li>
+                <li>The first player to get 5 in a row win. 5 in a row can be horizontal, vertical, or diagonal.</li>
+            </ul>
+            <button onclick="hideRules()">Got it!</button>
+        </div>
+    </div>
+
+    <p id="info"></p>
+    <table id="board"></table>
+    <div class="footer">
+        <span>P1 win: <strong id="score">0</strong> | P2 win: <strong id="p2score">0</strong></span>
+        <button onclick="init()">Play</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
